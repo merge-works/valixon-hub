@@ -72,7 +72,8 @@
   .head-center .lead{margin:0 auto;}
 
   /* PRODUCT FAMILY */
-  .family-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:52px;}
+  .family-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:52px;}
+  @media (max-width:1100px){.family-grid{grid-template-columns:1fr 1fr;}}
   .family-card{display:block;background:#fff;border:2px solid var(--line);border-radius:22px;padding:32px 28px;transition:transform .15s,box-shadow .15s,border-color .15s;text-decoration:none;color:inherit;position:relative;}
   .family-card:hover{transform:translateY(-4px);box-shadow:0 20px 50px -25px rgba(143,29,61,.45);border-color:var(--teal);}
   .family-tag{display:inline-block;background:linear-gradient(135deg,#74162F,#A92B4C);color:#fff;font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:1.2px;padding:4px 10px;border-radius:6px;margin-bottom:16px;}
@@ -199,6 +200,7 @@
       <a href="#products" data-i18n="nav.products">Products</a>
       <a href="#pillars" data-i18n="nav.pillars">Platform</a>
       <a href="#audience" data-i18n="nav.who">Who it's for</a>
+      <a href="https://consult.valixondental.com/" data-i18n="nav.consult">Consult</a>
       <a href="#exit" data-i18n="nav.exit">Selling or exiting?</a>
     </div>
     <div class="nav-right">
@@ -234,7 +236,7 @@
   <div class="wrap">
     <div class="head-center">
       <div class="kicker" data-i18n="prod.kicker">The Valixon family</div>
-      <h2 data-i18n="prod.title">Three products. One platform.</h2>
+      <h2 data-i18n="prod.title">Four products. One platform.</h2>
       <p class="lead" data-i18n="prod.sub">Every Valixon product tackles a different part of running a modern dental practice. Use one, or use them all — they share the same data and design.</p>
     </div>
     <div class="family-grid">
@@ -269,6 +271,17 @@
         <div class="family-sub" data-i18n="prod.c.sub">AI hiring</div>
         <p class="family-desc" data-i18n="prod.c.desc">Post an opening for a dental receptionist, assistant, or dentist. Our AI screens, ranks, and shortlists candidates so you spend one hour on hiring, not ten.</p>
         <div class="family-cta" data-i18n="prod.c.cta">Try Talent Scout</div>
+      </a>
+
+      <a href="https://consult.valixondental.com/" class="family-card">
+        <span class="family-tag" data-i18n="prod.tag.live">Live</span>
+        <div class="family-icon">
+          <svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="8" y1="9" x2="16" y2="9"/><line x1="8" y1="13" x2="13" y2="13"/></svg>
+        </div>
+        <h3>Valixon Consult</h3>
+        <div class="family-sub" data-i18n="prod.d.sub">Expert consultations</div>
+        <p class="family-desc" data-i18n="prod.d.desc">Book a 30-minute session with experienced dentists and clinic owners across 12 business topics, from 900 baht. Experienced in the field? Apply to become an advisor.</p>
+        <div class="family-cta" data-i18n="prod.d.cta">Book a consultation</div>
       </a>
     </div>
   </div>
@@ -475,7 +488,7 @@
           <span class="logo-mark"><img src="assets/logo.jpg" alt="Valixon" /></span>
           Valixon
         </div>
-        <p class="foot-about" data-i18n="footer.about">The AI operating system for dental practices. Clinic OS, HR, AI recruitment, and confidential exit advisory. Bilingual Thai and English.</p>
+        <p class="foot-about" data-i18n="footer.about">The AI operating system for dental practices. Clinic OS, HR, AI recruitment, expert consultations, and confidential exit advisory. Bilingual Thai and English.</p>
         <div class="socials">
           <a href="#" aria-label="LINE"><svg viewBox="0 0 24 24"><path d="M19.365 9.863c.349 0 .63.285.63.631 0 .345-.281.63-.63.63h-1.755v1.125h1.755c.349 0 .63.283.63.63 0 .344-.281.629-.63.629h-2.386c-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63h2.386c.346 0 .627.285.627.63 0 .349-.281.63-.63.63h-1.755v1.125h1.755zm-3.855 3.016c0 .27-.174.51-.432.596-.064.021-.133.031-.199.031-.211 0-.391-.09-.51-.25l-2.443-3.317v2.94c0 .344-.279.629-.631.629-.346 0-.626-.285-.626-.629V8.108c0-.27.173-.51.43-.595.06-.023.136-.033.194-.033.195 0 .375.104.495.254l2.462 3.33V8.108c0-.345.282-.63.63-.63.345 0 .63.285.63.63v4.771zm-5.741 0c0 .344-.282.629-.631.629-.345 0-.627-.285-.627-.629V8.108c0-.345.282-.63.63-.63.346 0 .628.285.628.63v4.771zm-2.466.629H4.917c-.345 0-.63-.285-.63-.629V8.108c0-.345.285-.63.63-.63.348 0 .63.285.63.63v4.141h1.756c.348 0 .629.283.629.63 0 .344-.282.629-.629.629M24 10.314C24 4.943 18.615.572 12 .572S0 4.943 0 10.314c0 4.811 4.27 8.842 10.035 9.608.391.082.923.258 1.058.59.12.301.079.766.038 1.08l-.164 1.02c-.045.301-.24 1.186 1.049.645 1.291-.539 6.916-4.078 9.436-6.975C23.176 14.393 24 12.458 24 10.314"/></svg></a>
           <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073"/></svg></a>
@@ -488,6 +501,8 @@
         <a href="https://clinic.valixondental.com/">Valixon Clinic OS</a>
         <a href="https://hr.valixondental.com/">Valixon HR</a>
         <a href="https://talent.valixondental.com" target="_blank" rel="noopener">Valixon Talent Scout ↗</a>
+        <a href="https://consult.valixondental.com/">Valixon Consult</a>
+        <a href="https://consult.valixondental.com/advisors.html" data-i18n="footer.advisor">Become an advisor</a>
         <a href="#exit" data-i18n="footer.exit">Exit inquiry</a>
       </div>
       <div class="foot-col">
@@ -509,13 +524,13 @@ const LEADS_ENDPOINT = 'https://script.google.com/macros/s/AKfycbxA1AGyxjFG1UAHV
 
 const translations = {
   en: {
-    "nav.products":"Products","nav.pillars":"Platform","nav.who":"Who it's for","nav.exit":"Selling or exiting?","nav.cta":"Talk to us",
+    "nav.products":"Products","nav.pillars":"Platform","nav.who":"Who it's for","nav.consult":"Consult","nav.exit":"Selling or exiting?","nav.cta":"Talk to us",
     "hero.badge":"✦ The AI operating system for dental practices",
     "hero.title":"Every stage of your dental practice. <span class='hl'>One Valixon platform.</span>",
     "hero.sub":"From daily operations to team performance to your eventual exit, Valixon is a family of AI products built for dental clinic owners, groups, and labs. Bilingual Thai and English.",
     "hero.cta":"Explore our products","hero.cta2":"Confidential exit conversation",
     "hero.trust":"Designed with Dr. Nitthakarn Detkhrut, DDS · Practicing dentist",
-    "prod.kicker":"The Valixon family","prod.title":"Three products. One platform.",
+    "prod.kicker":"The Valixon family","prod.title":"Four products. One platform.",
     "prod.sub":"Every Valixon product tackles a different part of running a modern dental practice. Use one, or use them all. They share the same data and design.",
     "prod.tag.live":"Live","prod.tag.soon":"Coming soon",
     "prod.a.sub":"Daily operations",
@@ -527,6 +542,9 @@ const translations = {
     "prod.c.sub":"AI hiring",
     "prod.c.desc":"Post an opening for a dental receptionist, assistant, or dentist. Our AI screens, ranks, and shortlists candidates so you spend one hour on hiring, not ten.",
     "prod.c.cta":"Try Talent Scout",
+    "prod.d.sub":"Expert consultations",
+    "prod.d.desc":"Book a 30-minute session with experienced dentists and clinic owners across 12 business topics, from 900 baht. Experienced in the field? Apply to become an advisor.",
+    "prod.d.cta":"Book a consultation",
     "pil.kicker":"The Valixon platform","pil.title":"Four pillars every dental clinic needs.",
     "pil.sub":"Valixon covers the four operational areas that separate a well-run dental practice from one that runs its owner.",
     "pil.1.t":"Inventory","pil.1.d":"Never run out. Never waste. Always know what to reorder.",
@@ -568,19 +586,19 @@ const translations = {
     "exitForm.privacy":"Your submission is confidential and goes only to our M&A team. We never sell, share, or list your business without your written consent.",
     "exitForm.done.title":"Inquiry received",
     "exitForm.done.text":"Thank you. Our M&A team will reach out within 2 business days for a confidential conversation. Everything you shared stays with our team only.",
-    "footer.about":"The AI operating system for dental practices. Clinic OS, HR, AI recruitment, and confidential exit advisory. Bilingual Thai and English.",
-    "footer.explore":"Products","footer.exit":"Exit inquiry","footer.contact":"Get in touch","footer.line":"LINE: @valixondental",
+    "footer.about":"The AI operating system for dental practices. Clinic OS, HR, AI recruitment, expert consultations, and confidential exit advisory. Bilingual Thai and English.",
+    "footer.explore":"Products","footer.advisor":"Become an advisor","footer.exit":"Exit inquiry","footer.contact":"Get in touch","footer.line":"LINE: @valixondental",
     "footer.rights":"© 2026 Valixon Co., Ltd. · บริษัท วาลิกซอน จำกัด · All rights reserved.",
     "footer.made":"คืนหมอให้คนไข้ · Return dentists to their patients."
   },
   th: {
-    "nav.products":"ผลิตภัณฑ์","nav.pillars":"แพลตฟอร์ม","nav.who":"เหมาะกับใคร","nav.exit":"ต้องการขายหรือออก?","nav.cta":"ปรึกษาเรา",
+    "nav.products":"ผลิตภัณฑ์","nav.pillars":"แพลตฟอร์ม","nav.who":"เหมาะกับใคร","nav.consult":"ปรึกษาผู้เชี่ยวชาญ","nav.exit":"ต้องการขายหรือออก?","nav.cta":"ปรึกษาเรา",
     "hero.badge":"✦ ระบบปฏิบัติการ AI สำหรับคลินิกทันตกรรม",
     "hero.title":"ทุกช่วงของคลินิกทันตกรรมของคุณ <span class='hl'>รวมไว้ในแพลตฟอร์ม Valixon เดียว</span>",
     "hero.sub":"ตั้งแต่การบริหารประจำวัน การจัดการทีม จนถึงการวางแผนออกจากธุรกิจ Valixon คือครอบครัวผลิตภัณฑ์ AI ที่สร้างขึ้นเพื่อเจ้าของคลินิก กลุ่มคลินิก และแล็บทันตกรรม รองรับทั้งภาษาไทยและอังกฤษ",
     "hero.cta":"สำรวจผลิตภัณฑ์ของเรา","hero.cta2":"ปรึกษาเรื่องออกจากธุรกิจแบบเป็นความลับ",
     "hero.trust":"ออกแบบร่วมกับ ทพญ.นิษฐกานต์ เดชครุธ · ทันตแพทย์ผู้ปฏิบัติงานจริง",
-    "prod.kicker":"ครอบครัว Valixon","prod.title":"3 ผลิตภัณฑ์ แพลตฟอร์มเดียว",
+    "prod.kicker":"ครอบครัว Valixon","prod.title":"4 ผลิตภัณฑ์ แพลตฟอร์มเดียว",
     "prod.sub":"แต่ละผลิตภัณฑ์ของ Valixon ดูแลแต่ละส่วนของการบริหารคลินิกทันตกรรมยุคใหม่ ใช้ตัวเดียวหรือหลายตัวร่วมกันก็ได้ เพราะทั้งหมดใช้ข้อมูลและดีไซน์เดียวกัน",
     "prod.tag.live":"พร้อมใช้","prod.tag.soon":"เร็วๆนี้",
     "prod.a.sub":"บริหารรายวัน",
@@ -592,6 +610,9 @@ const translations = {
     "prod.c.sub":"AI จ้างงาน",
     "prod.c.desc":"ประกาศตำแหน่ง Reception ผู้ช่วย หรือทันตแพทย์ AI ของเราคัดกรอง จัดอันดับ และคัดลิสต์ผู้สมัคร คุณใช้เวลาสัมภาษณ์แค่ 1 ชั่วโมง ไม่ใช่ 10",
     "prod.c.cta":"ทดลอง Talent Scout",
+    "prod.d.sub":"ปรึกษาผู้เชี่ยวชาญ",
+    "prod.d.desc":"จองเวลาปรึกษา 30 นาทีกับทันตแพทย์และเจ้าของคลินิกตัวจริง ใน 12 หัวข้อธุรกิจ เริ่มต้น 900 บาท มีประสบการณ์ในวงการ? สมัครเป็นที่ปรึกษาได้",
+    "prod.d.cta":"จองเวลาปรึกษา",
     "pil.kicker":"แพลตฟอร์ม Valixon","pil.title":"4 เสาหลักที่ทุกคลินิกทันตกรรมต้องการ",
     "pil.sub":"Valixon ครอบคลุม 4 ด้านที่แยกคลินิกที่บริหารดี ออกจากคลินิกที่บริหารเจ้าของ",
     "pil.1.t":"สต็อก","pil.1.d":"ไม่มีของขาด ไม่มีของเสีย รู้ทันเวลาว่าต้องสั่งอะไร",
@@ -633,8 +654,8 @@ const translations = {
     "exitForm.privacy":"ข้อมูลของคุณเป็นความลับและส่งถึงทีม M&A ของเราเท่านั้น เราไม่ขาย ไม่แชร์ และไม่ประกาศธุรกิจของคุณโดยไม่มีความยินยอมเป็นลายลักษณ์อักษร",
     "exitForm.done.title":"ได้รับคำถามแล้ว",
     "exitForm.done.text":"ขอบคุณค่ะ ทีม M&A ของเราจะติดต่อกลับภายใน 2 วันทำการเพื่อคุยเป็นความลับ ทุกอย่างที่คุณแบ่งปันจะอยู่กับทีมของเราเท่านั้น",
-    "footer.about":"ระบบปฏิบัติการ AI สำหรับคลินิกทันตกรรม Clinic OS, HR, AI จ้างงาน และที่ปรึกษาการออกจากธุรกิจเป็นความลับ รองรับทั้งไทยและอังกฤษ",
-    "footer.explore":"ผลิตภัณฑ์","footer.exit":"ปรึกษาเรื่องออกจากธุรกิจ","footer.contact":"ติดต่อเรา","footer.line":"LINE: @valixondental",
+    "footer.about":"ระบบปฏิบัติการ AI สำหรับคลินิกทันตกรรม Clinic OS, HR, AI จ้างงาน, ปรึกษาผู้เชี่ยวชาญ และที่ปรึกษาการออกจากธุรกิจเป็นความลับ รองรับทั้งไทยและอังกฤษ",
+    "footer.explore":"ผลิตภัณฑ์","footer.advisor":"สมัครเป็นที่ปรึกษา","footer.exit":"ปรึกษาเรื่องออกจากธุรกิจ","footer.contact":"ติดต่อเรา","footer.line":"LINE: @valixondental",
     "footer.rights":"© 2026 บริษัท วาลิกซอน จำกัด · Valixon Co., Ltd. สงวนลิขสิทธิ์",
     "footer.made":"คืนหมอให้คนไข้ · Return dentists to their patients."
   }
